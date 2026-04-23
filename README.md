@@ -1,70 +1,116 @@
-# Getting Started with Create React App
+# 🗳️ Stellar Blockchain Voting App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A decentralized voting application built on the Stellar blockchain, enabling secure, transparent, and tamper-proof elections with wallet-based authentication.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+* 🔐 **Wallet Integration** – Users authenticate using Stellar wallets
+* ⛓️ **On-Chain Voting** – Votes are recorded as irreversible blockchain transactions
+* 📊 **Real-Time Results** – Live vote counts and percentage tracking
+* 🧾 **Transaction Confirmation** – Users verify before submitting votes
+* 🏆 **Winner Detection** – Automatically displays election results when voting closes
+* 🎯 **Clean UI** – Interactive and responsive React-based interface
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+* **Frontend:** React.js
+* **Blockchain:** Stellar (Testnet)
+* **State Management:** React Context API
+* **Styling:** CSS
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 📂 Project Structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+client/
+├── src/
+│   ├── pages/
+│   │   └── VotePage.jsx
+│   ├── StellarContext.js
+│   ├── App.js
+│   └── index.js
+├── public/
+├── package.json
+└── README.md
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ How It Works
 
-### `npm run eject`
+1. User connects their Stellar wallet
+2. Elections and candidates are fetched from the blockchain
+3. User selects a candidate
+4. A confirmation modal appears
+5. Vote is signed and submitted as a Stellar transaction
+6. Results update in real-time
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ▶️ Getting Started
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 1. Clone the repository
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```
+git clone https://github.com/codenoodle23/stellar-voting-app.git
+cd stellar-voting-app/client
+```
 
-## Learn More
+### 2. Install dependencies
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```
+npm install
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 3. Run the app
 
-### Code Splitting
+```
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+App will run at:
 
-### Analyzing the Bundle Size
+```
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🌐 Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+You can deploy this project easily using:
 
-### Advanced Configuration
+* Vercel
+* Netlify
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 📸 Screenshots
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+*Add screenshots of your UI here (recommended for better presentation)*
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🔮 Future Improvements
+
+* 🔗 Stellar transaction hash + explorer integration
+* 📱 Mobile responsiveness improvements
+* 🔔 Toast notifications for transaction status
+* 🧠 Smart contract enhancements for election logic
+
+---
+
+## 👨‍💻 Author
+
+**Anup Badiger**
+
+---
+
+## 📜 License
+
+This project is open-source and available under the MIT License.
